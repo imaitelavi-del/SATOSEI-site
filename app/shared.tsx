@@ -39,19 +39,18 @@ export function Intro() {
     <section className="section wrap split">
       <div>
         <div className="eyebrow">About SATOSEI</div>
-        <h2>Connecting Businesses with Global Procurement Markets.</h2>
+        <h2>Global Opportunities. Local Intelligence.</h2>
       </div>
       <div>
         <p>
-          SATOSEI is an international procurement advisory firm helping
-          businesses identify, pursue and secure high-value public and private
-          sector contracts across global markets.
+          SATOSEI is being established as an international procurement advisory
+          business. We plan to register a UK limited company to help
+          organisations identify and compete for public and private sector
+          contracts across borders.
         </p>
         <p>
-          We bridge regulatory, linguistic, operational and commercial barriers,
-          supporting organisations throughout the procurement lifecycle, from
-          opportunity discovery and qualification to tender submission and
-          post-award activities.
+          We welcome preliminary enquiries about future projects. We will begin
+          accepting advisory assignments only after incorporation.
         </p>
         <a className="textLink" href={basePath + "/about/"}>
           About us <ArrowRight />
@@ -64,8 +63,14 @@ export function Capabilities({ full = false }) {
   return (
     <div className="warm">
       <section className="wrap section">
-        <div className="eyebrow">Our Services</div>
+        <div className="eyebrow">Our planned services</div>
         <h2>International procurement advisory</h2>
+        <p>
+          After incorporation, we plan to support organisations with opportunity
+          assessment, local procurement requirements, bid preparation and tender
+          submissions. The examples below describe how we intend to work with
+          clients.
+        </p>
         {services.map(([title, q, body, items], i) => {
           const Icon = [ScanSearch, Globe2, FilePenLine, ClipboardCheck][i];
           const content = (
@@ -102,7 +107,7 @@ export function Capabilities({ full = false }) {
         })}
         {!full && (
           <a className="textLink" href={basePath + "/services/"}>
-            Explore all services <ArrowRight />
+            Explore our planned services <ArrowRight />
           </a>
         )}
       </section>
@@ -131,9 +136,15 @@ export function CTA() {
   return (
     <section className="warm">
       <div className="wrap section flex justify-between items-center flex-wrap gap-6">
-        <h2>Discuss your opportunity.</h2>
+        <div>
+          <h2>Considering a future tender?</h2>
+          <p>
+            Tell us which market you are exploring and what support you may
+            need.
+          </p>
+        </div>
         <a className="btn dark" href={basePath + "/contact/"}>
-          Request a Consultation <ArrowRight size={18} />
+          Make a preliminary enquiry <ArrowRight size={18} />
         </a>
       </div>
     </section>

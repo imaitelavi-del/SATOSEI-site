@@ -50,8 +50,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               </div>
             </div>
             <div className="fine">
-              © {new Date().getFullYear()} {site.name}. All rights reserved.
-              Imagery is illustrative.
+              SATOSEI is preparing to register as a UK limited company.
+              Preliminary enquiries only.
+              <br />© {new Date().getFullYear()} {site.name}. All rights
+              reserved. Imagery is illustrative.
             </div>
           </div>
         </footer>
@@ -72,4 +74,3 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     </html>
   );
 }
-

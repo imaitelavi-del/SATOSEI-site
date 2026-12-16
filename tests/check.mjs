@@ -64,6 +64,25 @@ try {
       );
     });
     assert.equal(await page.locator("h1").count(), 1);
+    const wrongTargets = await page.locator("a[href]").evaluateAll((links) =>
+      links
+        .filter((a) => {
+          if (!["http:", "https:"].includes(a.protocol)) return false;
+          if (a.origin === location.origin) return a.target === "_blank";
+          return (
+            a.target !== "_blank" ||
+            !a.relList.contains("noopener") ||
+            !a.relList.contains("noreferrer")
+          );
+        })
+        .map((a) => a.href),
+    );
+    assert.deepEqual(wrongTargets, []);
+    if (url.endsWith("/cookies/") || url.endsWith("/terms/"))
+      assert.doesNotMatch(
+        await page.locator("main").innerText(),
+        /Hosting and email|Who operates this website/,
+      );
     for (const href of await page
       .locator("a")
       .evaluateAll((links) => links.map((l) => l.getAttribute("href"))))

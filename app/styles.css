@@ -628,3 +628,18 @@ footer p {
     transition: none !important;
   }
 }
+
+mark {
+  background: #f8e7c1;
+  color: #49341a;
+  padding: 2px 4px;
+}
+.prose h2 {
+  margin-top: 2em;
+}
+.fine {
+  line-height: 2;
+}
+.hero .btn {
+  gap: 14px;
+}

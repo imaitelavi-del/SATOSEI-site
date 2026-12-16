@@ -79,15 +79,16 @@ export function Hero() {
           <em>Opportunities.</em>
         </h1>
         <p>
-          Helping businesses navigate complex procurement environments, enter
-          international markets and compete for high-value contracts.
+          We welcome preliminary enquiries about future tenders and
+          international market entry. Advisory assignments will begin only after
+          incorporation.
         </p>
         <div className="actions">
           <a className="btn" href={basePath + "/contact/"}>
-            Discuss Your Opportunity <ArrowRight size={18} />
+            Make a preliminary enquiry <ArrowRight size={18} />
           </a>
           <a className="btn outlineBtn" href={basePath + "/services/"}>
-            Explore Our Services <ArrowRight size={18} />
+            Explore our planned services <ArrowRight size={18} />
           </a>
         </div>
         <div className="controls flex items-center gap-3">
@@ -197,15 +198,18 @@ export function Contact() {
     <div className="wrap section split">
       <div>
         <div className="eyebrow">Business enquiries</div>
-        <h2>Request a Consultation</h2>
+        <h2>Make a preliminary enquiry</h2>
         <a className="textLink" href={"mailto:" + site.email}>
           {site.email}
           <ArrowRight size={17} />
         </a>
         <p>
-          Only your name, business email and a short description are required.
-          Please leave out sensitive information and confidential tender
-          documents.
+          We are taking preliminary enquiries only. We cannot take on a live bid
+          or manage a submission deadline at this stage.
+        </p>
+        <p>
+          Please leave out confidential tender documents, pricing, passwords and
+          sensitive personal information.
         </p>
       </div>
       <form
@@ -238,9 +242,9 @@ export function Contact() {
           Enquiry
           <select name="Enquiry">
             {[
-              "Request a Consultation",
-              "Discuss a Tender Opportunity",
-              "Explore International Market Entry",
+              "General enquiry",
+              "Future tender support",
+              "International market entry",
             ].map((x) => (
               <option key={x}>{x}</option>
             ))}
@@ -269,7 +273,7 @@ export function Contact() {
             const x = [
               "Industry",
               "Target procurement market",
-              "Service required",
+              "Area of interest (optional)",
             ][i];
             return (
               <label key={x}>
@@ -293,7 +297,7 @@ export function Contact() {
           autoComplete="off"
         />
         <label>
-          Opportunity description *
+          Brief outline of your enquiry *
           <textarea
             required
             name="Description"
@@ -313,7 +317,7 @@ export function Contact() {
           </a>
           .{" "}
           {
-            "This form prepares a draft in your email app. You choose when to send it."
+            "Selecting “Prepare email” opens a draft in your email app. You decide whether to send it."
           }
         </p>
         <button className="btn dark">

@@ -10,7 +10,7 @@ export const pages = [
     "about",
     "About Us",
     "Your Strategic Partner in International Procurement.",
-    "How we help suppliers decide where to compete and build credible bids across borders.",
+    "How we plan to help suppliers decide where to compete and build credible bids across borders.",
     3,
   ],
   [
@@ -24,14 +24,14 @@ export const pages = [
     "global-markets",
     "Global Markets",
     "Global Opportunities. Local Intelligence.",
-    "Explore cross-border procurement advisory services for the United Kingdom, Europe, Asia and North America.",
+    "Explore planned cross-border procurement advisory services for the United Kingdom, Europe, Asia and North America.",
     1,
   ],
   [
     "industries",
     "Industries",
     "Sector expertise for complex tenders.",
-    "See how we address the technical, operational and commercial questions buyers ask across ten industries.",
+    "See how we plan to address the technical, operational and commercial questions buyers ask across ten industries.",
     5,
   ],
   [
@@ -51,8 +51,8 @@ export const pages = [
   [
     "contact",
     "Contact",
-    "Discuss your opportunity.",
-    "Request a consultation with SATOSEI about a live tender, an international market or your next bid.",
+    "Considering a future tender?",
+    "Tell us briefly about your organisation, the market you are exploring and the support you may need after registration.",
     2,
   ],
   [
@@ -81,50 +81,50 @@ export const services = [
   [
     "Opportunity Intelligence & Qualification",
     "Which opportunities merit a bid?",
-    "We monitor tender notices and private invitations against your capabilities. We assess requests for proposals (RFPs), quotations (RFQs) and invitations to tender (ITTs), research competitors and test the likely cost of pursuit. You receive a shortlist with a reasoned bid or no-bid recommendation.",
+    "We will monitor tender notices and private invitations against your capabilities. We will assess requests for proposals (RFPs), quotations (RFQs) and invitations to tender (ITTs), research competitors and test the likely cost of pursuit. You will receive a shortlist with a reasoned bid or no-bid recommendation.",
     "Market intelligence and tender monitoring|Eligibility and competitor research|Commercial qualification and bid decisions",
   ],
   [
     "Cross-Border Compliance & Localisation",
     "Can you meet the buyer’s conditions?",
-    "We map supplier qualifications, regulatory requirements and regional evaluation criteria to your documents. We coordinate technical translation and adapt the response to local commercial conventions. Where delivery depends on a local partner, we help define consortium roles and evidence gaps.",
+    "We will map supplier qualifications, regulatory requirements and regional evaluation criteria to your documents. We will coordinate technical translation and adapt the response to local commercial conventions. Where delivery depends on a local partner, we will help define consortium roles and evidence gaps.",
     "Supplier qualification and compliance matrix|Technical localisation and cultural review|Partner search and consortium planning",
   ],
   [
     "Bid Writing & Commercial Structuring",
     "What will make the response convincing?",
-    "We build the bid strategy around evaluation weightings and agree a writing schedule with your specialists. We draft technical responses, reconcile pricing assumptions with delivery commitments and run an independent quality and compliance review before sign-off.",
+    "We will build the bid strategy around evaluation weightings and agree a writing schedule with your specialists. We will draft technical responses, reconcile pricing assumptions with delivery commitments and run an independent quality and compliance review before sign-off.",
     "Proposal development and project management|Expert interviews and pricing coordination|Quality assurance and final approvals",
   ],
   [
     "Submission & Post-Tender Governance",
     "What happens after sign-off?",
-    "We manage portal uploads, document versions and deadlines, then record submission receipts. During evaluation we coordinate clarifications and support contract negotiations. After the decision we facilitate a debrief and turn lessons into specific actions for mobilisation or the next competition.",
+    "We will manage portal uploads, document versions and deadlines, then record submission receipts. During evaluation we will coordinate clarifications and support contract negotiations. After the decision we will facilitate a debrief and turn lessons into specific actions for mobilisation or the next competition.",
     "Portal management and submission checks|Clarifications and negotiation support|Debrief and continuous improvement",
   ],
 ];
 export const regions = [
   [
     "United Kingdom",
-    "UK tender management services for local authority competitions, government frameworks and commercial contracts. We check framework access and organise evidence for transport, infrastructure and technology bids.",
+    "UK tender management services for local authority competitions, government frameworks and commercial contracts. We will check framework access and organise evidence for transport, infrastructure and technology bids.",
   ],
   [
     "Europe",
-    "Our European procurement consultancy helps suppliers assess EU opportunities, coordinate multilingual bids and align documentation with national commercial and regulatory requirements.",
+    "Our European procurement consultancy will help suppliers assess EU opportunities, coordinate multilingual bids and align documentation with national commercial and regulatory requirements.",
   ],
   [
     "Asia",
-    "For manufacturing and technology suppliers entering East and Southeast Asia, we examine local purchasing practices, regional qualification requirements and potential delivery partnerships.",
+    "For manufacturing and technology suppliers entering East and Southeast Asia, we will examine local purchasing practices, regional qualification requirements and potential delivery partnerships.",
   ],
   [
     "North America",
-    "We assess routes into federal and commercial procurement in the United States and Canada. US government tender support starts with international supplier eligibility, then tests delivery options for technology, infrastructure and industrial contracts.",
+    "We will assess routes into federal and commercial procurement in the United States and Canada. US government tender support starts with international supplier eligibility, then tests delivery options for technology, infrastructure and industrial contracts.",
   ],
 ];
 export const stages = [
   [
     "Discover",
-    "Define your target buyers, contract sizes and delivery geography. We scan procurement portals and forward plans to build a pipeline with dates and owners.",
+    "Define your target buyers, contract sizes and delivery geography. We will scan procurement portals and forward plans to build a pipeline with dates and owners.",
   ],
   [
     "Qualify",
@@ -150,43 +150,43 @@ export const stages = [
 export const sectors = [
   [
     "Technology & Digital Transformation",
-    "Buyers need to understand migration risk and service continuity. We link architecture, security evidence and support commitments to acceptance tests.",
+    "Buyers need to understand migration risk and service continuity. We will link architecture, security evidence and support commitments to acceptance tests.",
   ],
   [
     "Transport & Mobility",
-    "Working on live networks limits access. Our transport tender consultancy helps explain possessions, phased delivery and passenger disruption controls.",
+    "Working on live networks limits access. Our transport tender consultancy will help explain possessions, phased delivery and passenger disruption controls.",
   ],
   [
     "Infrastructure & Construction",
-    "Unclear interfaces can distort pricing. Our infrastructure procurement advisory work aligns work packages, programme dependencies and subcontractor responsibilities.",
+    "Unclear interfaces can distort pricing. Our infrastructure procurement advisory work will align work packages, programme dependencies and subcontractor responsibilities.",
   ],
   [
     "Manufacturing & Industrial Equipment",
-    "Technical equivalents can be difficult to compare. We map specifications to test records, capacity, warranties and spare parts provision.",
+    "Technical equivalents can be difficult to compare. We will map specifications to test records, capacity, warranties and spare parts provision.",
   ],
   [
     "Energy & Sustainability",
-    "Carbon claims need a clear basis. We organise baseline data, measurement boundaries and reporting commitments against the buyer’s criteria.",
+    "Carbon claims need a clear basis. We will organise baseline data, measurement boundaries and reporting commitments against the buyer’s criteria.",
   ],
   [
     "Logistics & Supply Chain",
-    "Border delays can undermine service levels. We help document routing assumptions, contingency capacity and the cost of alternative routes.",
+    "Border delays can undermine service levels. We will help document routing assumptions, contingency capacity and the cost of alternative routes.",
   ],
   [
     "Professional & Business Services",
-    "Scoring often depends on named personnel. We align role profiles and availability with the proposed method and fee schedule.",
+    "Scoring often depends on named personnel. We will align role profiles and availability with the proposed method and fee schedule.",
   ],
   [
     "Healthcare & Life Sciences",
-    "Buyers may require product traceability and continuity of supply. We coordinate the quality team’s evidence and flag missing approvals for specialist review.",
+    "Buyers may require product traceability and continuity of supply. We will coordinate the quality team’s evidence and flag missing approvals for specialist review.",
   ],
   [
     "Government & Public Sector",
-    "Public sector tender consultancy starts with mandatory declarations. We assign owners to each requirement and link social value commitments to measurable outputs.",
+    "Public sector tender consultancy starts with mandatory declarations. We will assign owners to each requirement and link social value commitments to measurable outputs.",
   ],
   [
     "Telecommunications",
-    "Coverage figures can mask local constraints. We structure deployment plans around site access, resilience testing and service restoration targets.",
+    "Coverage figures can mask local constraints. We will structure deployment plans around site access, resilience testing and service restoration targets.",
   ],
 ];
 export const articles = [

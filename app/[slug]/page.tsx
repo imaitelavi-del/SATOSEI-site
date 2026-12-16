@@ -48,7 +48,15 @@ function Policy({ slug }: { slug: string }) {
             Contact {site.email} to ask about access, correction, deletion,
             restriction, objection or portability where applicable. You may
             complain to the{" "}
-            <a href="https://ico.org.uk/">Information Commissioner’s Office</a>{" "}
+            <a
+              href="https://ico.org.uk/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Information Commissioner’s Office{" "}
+              <span aria-hidden="true">↗</span>
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>{" "}
             or your local supervisory authority.
           </p>
         </>
@@ -73,16 +81,31 @@ function Policy({ slug }: { slug: string }) {
         </>
       ) : (
         <>
-          <h2>Site preferences and tracking</h2>
+          <p>Last updated 16 December 2026</p>
           <p>
-            This site uses no advertising or analytics cookies. The menu, market
-            selection and tender stages use temporary page memory. We serve
-            fonts and photography locally. There are no optional tracking
-            technologies to accept or reject.
+            SATOSEI respects your privacy. We do not use advertising cookies,
+            behavioural tracking technologies or third-party analytics.
+            Accordingly, no optional cookie consent is requested when you visit
+            our website.
+          </p>
+          <h2>How this website works</h2>
+          <p>
+            Our site does not save your choices in local storage or session
+            storage.
           </p>
           <p>
-            External websites and your email provider have their own policies.
-            You can review stored data in your browser settings.
+            The menu, image carousel, market map and procurement stages use
+            temporary page memory to respond to your selections. Your browser
+            may cache files such as images, fonts and styles so pages load more
+            quickly. We serve these files from satosei.com.
+          </p>
+          <h2>Your choices</h2>
+          <p>
+            You can review and clear site data and cached files in your browser
+            settings. We currently have no optional tracking technologies for
+            you to manage. If we introduce technologies that require consent, we
+            will explain them and ask for your choice before activating them.
+            You will be able to change that choice.
           </p>
         </>
       )}
@@ -148,16 +171,15 @@ export default async function Page({ params }: Props) {
                 </div>
                 <div>
                   <p>
-                    SATOSEI helps manufacturers, contractors, technology firms
-                    and service providers compete beyond their home markets. We
-                    work alongside internal commercial teams, from an SME
-                    exploring its first export tender to an enterprise
-                    coordinating several regional partners.
+                    SATOSEI is being established as an international procurement
+                    advisory business. We plan to register a UK limited company
+                    to help organisations identify and compete for public and
+                    private sector contracts across borders.
                   </p>
                   <p>
-                    Can you fulfil the buyer’s requirements on terms that work
-                    for your business? Our advice includes a recommendation to
-                    step away when the evidence points against a bid.
+                    We welcome preliminary enquiries about future projects. We
+                    will begin accepting advisory assignments only after
+                    incorporation.
                   </p>
                 </div>
               </section>
@@ -165,7 +187,7 @@ export default async function Page({ params }: Props) {
                 <div className="wrap section split">
                   <Photo id={9} />
                   <div>
-                    <h2>How we work</h2>
+                    <h2>Our principles</h2>
                     <h3>Discretion</h3>
                     <p>
                       Agree who needs access before circulating bid material.
@@ -190,11 +212,11 @@ export default async function Page({ params }: Props) {
               <Capabilities full />
               <section className="wrap section split">
                 <div>
-                  <h2>Where we look</h2>
+                  <h2>Procurement sources</h2>
                   <p>
-                    We tailor searches to the buyer, territory and procurement
-                    route. These independent sources are examples. SATOSEI has
-                    no official affiliation with them.
+                    We plan to tailor searches to the buyer, territory and
+                    procurement route. These independent sources are examples.
+                    SATOSEI has no official affiliation with them.
                   </p>
                 </div>
                 <ul>
