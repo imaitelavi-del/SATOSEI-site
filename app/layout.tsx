@@ -1,6 +1,6 @@
 import "./styles.css";
+import cities from "./cities.json";
 import Image from "next/image";
-
 import { Navigation } from "./interactive";
 import { site, pages, basePath } from "./content";
 export const metadata = {
@@ -53,7 +53,62 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               SATOSEI is preparing to register as a UK limited company.
               Preliminary enquiries only.
               <br />© {new Date().getFullYear()} {site.name}. All rights
-              reserved. Imagery is illustrative.
+              reserved except where otherwise licensed. Imagery is illustrative.
+              <details className="credits">
+                <summary>Photography and map credits</summary>
+                <p>
+                  City photographs from Wikimedia Commons, resized and converted
+                  to WebP. The layout crops each photograph to fit the screen.
+                  Each photograph retains the licence shown below.
+                </p>
+                {cities.map((c) => (
+                  <p key={c.name}>
+                    <strong>{c.name}</strong> ·{" "}
+                    <a
+                      href={"https://commons.wikimedia.org/wiki/File:" + c.file}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {c.file.replaceAll("_", " ")} ↗
+                    </a>{" "}
+                    by {c.author} ·{" "}
+                    <a
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      href={
+                        "https://creativecommons.org/" +
+                        {
+                          "CC BY 2.0": "licenses/by/2.0/",
+                          "CC BY-SA 4.0": "licenses/by-sa/4.0/",
+                          "CC0 1.0": "publicdomain/zero/1.0/",
+                        }[c.license]
+                      }
+                    >
+                      {c.license} ↗
+                    </a>
+                  </p>
+                ))}
+                <p>
+                  City coordinates from{" "}
+                  <a
+                    href="https://www.geonames.org/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GeoNames ↗
+                  </a>{" "}
+                  (
+                  <a
+                    href="https://creativecommons.org/licenses/by/4.0/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    CC BY 4.0 ↗
+                  </a>
+                  ). Map data from Natural Earth. Other illustrations are
+                  AI-generated.
+                </p>
+              </details>
             </div>
           </div>
         </footer>

@@ -106,9 +106,21 @@ try {
     );
   }
   await page.goto(base + prefix + "/");
-  await page.getByLabel("Next city").click();
-  await page.getByText("Singapore", { exact: true }).waitFor();
-  await page.getByLabel("Asia", { exact: true }).click();
+  for (const city of ["Brussels", "Singapore", "New York", "London"]) {
+    await page.getByLabel("Next city").click();
+    await page
+      .locator(".controls [aria-live]")
+      .getByText(city, { exact: false })
+      .waitFor();
+    await page.locator(".hero img").evaluate((img) => img.decode());
+  }
+  for (const city of ["New York", "London", "Brussels", "Singapore"]) {
+    await page.locator(".world").getByRole("button", { name: city }).click();
+    await page
+      .locator(".cityFocus")
+      .getByText(city, { exact: false })
+      .waitFor();
+  }
   await page.getByText(/For manufacturing/).waitFor();
   await page.getByRole("button", { name: /Qualify/ }).click();
   await page.getByText(/Check mandatory/).waitFor();

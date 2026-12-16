@@ -1,7 +1,7 @@
 "use client";
 import { useState, useRef } from "react";
 import { usePathname } from "next/navigation";
-
+import cities from "./cities.json";
 import Image from "next/image";
 import { ArrowRight, ArrowLeft, Menu, X, MapPin } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
@@ -14,7 +14,6 @@ import {
   site,
   basePath,
 } from "./content";
-
 export function Navigation() {
   const [open, set] = useState(false),
     path = usePathname(),
@@ -67,7 +66,14 @@ export function Hero() {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.45 }}
       >
-        <Image fill priority src={basePath + "/" + index + ".webp"} alt="" />
+        <Image
+          fill
+          priority
+          src={basePath + "/" + cities[index].photo + ".webp"}
+          alt={cities[index].alt}
+          data-city={cities[index].name}
+          style={{ objectPosition: cities[index].focus + "% 47%" }}
+        />
       </motion.div>
       <div className="wrap relative">
         <div className="eyebrow">International Procurement Advisory</div>
@@ -96,19 +102,21 @@ export function Hero() {
             <button
               key={n}
               aria-label={(n < 0 ? "Previous" : "Next") + " city"}
-              onClick={() => set((index + n + 3) % 3)}
+              onClick={() => set((index + n + cities.length) % cities.length)}
             >
               {n < 0 ? <ArrowLeft size={18} /> : <ArrowRight size={18} />}
             </button>
           ))}
           <span className="ml-2">0{index + 1}</span>
           <div className="track">
-            <div style={{ width: ((index + 1) * 100) / 3 + "%" }} />
+            <div style={{ width: ((index + 1) * 100) / cities.length + "%" }} />
           </div>
-          03
+          0{cities.length}
           <span className="ml-auto flex items-center gap-2" aria-live="polite">
             <MapPin size={16} />
-            {["London, UK", "Singapore", "New York, USA"][index]}
+            {[cities[index].name, cities[index].country]
+              .filter(Boolean)
+              .join(", ")}
           </span>
         </div>
       </div>
@@ -124,32 +132,52 @@ export function Markets() {
         <h2>
           Global Opportunities. <em>Local Intelligence.</em>
         </h2>
+        <p className="mapNote">
+          Select a city to explore its procurement region. The markers show city
+          centres, not SATOSEI offices.
+        </p>
         <div className="marketGrid">
           <div
             className="world"
+            id="city-map"
             style={{ backgroundImage: "url(" + basePath + "/map.svg)" }}
           >
-            {[
-              [50, 24.3],
-              [54.5, 27.4],
-              [81, 40],
-              [25.7, 31],
-            ].map(([left, top], i) => (
+            <svg
+              viewBox="0 0 900 460"
+              aria-hidden="true"
+              className="absolute inset-0 w-full h-full"
+            >
+              {cities.map(({ x, y, lx, ly, name }, i) => (
+                <g key={name} className={market === i ? "selectedCity" : ""}>
+                  <line
+                    x1={x}
+                    y1={y}
+                    x2={lx}
+                    y2={ly}
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                  />
+                  <circle
+                    cx={x}
+                    cy={y}
+                    r={i < 2 ? 4.4 : 6}
+                    fill="currentColor"
+                    stroke="#091e35"
+                    strokeWidth="1.2"
+                  />
+                </g>
+              ))}
+            </svg>
+            {cities.map(({ lx, ly, name, lat, lon }, i) => (
               <button
-                key={i}
+                key={name}
                 aria-pressed={market === i}
-                aria-label={regions[i][0]}
-                title={regions[i][0]}
-                style={{
-                  left: left + "%",
-                  top: top + "%",
-                  transform:
-                    "translate(" +
-                    (i === 0 ? "-84%" : i === 1 ? "-16%" : "-50%") +
-                    ",-50%)",
-                }}
+                title={name + " · " + lat + ", " + lon}
+                style={{ left: lx / 9 + "%", top: ly / 4.6 + "%" }}
                 onClick={() => set(i)}
-              />
+              >
+                {name}
+              </button>
             ))}
           </div>
           <div>
@@ -159,7 +187,15 @@ export function Markets() {
                   {name}
                   <ArrowRight size={20} />
                 </button>
-                {market === i && <p aria-live="polite">{info}</p>}
+                {market === i && (
+                  <p aria-live="polite">
+                    <strong className="cityFocus">
+                      {cities[i].name} · {cities[i].lat}° N,{" "}
+                      {Math.abs(cities[i].lon)}° {cities[i].lon < 0 ? "W" : "E"}
+                    </strong>
+                    {info}
+                  </p>
+                )}
               </div>
             ))}
           </div>
@@ -219,7 +255,6 @@ export function Contact() {
           const data = new FormData(e.currentTarget);
           if (data.get("website")) return;
           data.delete("website");
-
           const body = Array.from(data.entries())
             .filter(([, v]) => v)
             .map(([k, v]) => k + ": " + v)
