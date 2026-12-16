@@ -364,24 +364,7 @@ li::marker {
   margin-bottom: 10px;
 }
 .credits {
-  border: none;
-  padding: 0;
   overflow-wrap: anywhere;
-}
-.credits summary {
-  font:
-    600 14px Manrope,
-    sans-serif;
-  letter-spacing: 0;
-  display: list-item;
-  list-style: revert;
-}
-.credits p {
-  max-width: 100%;
-  margin-bottom: 10px;
-}
-.credits a {
-  text-decoration: underline;
 }
 .hero img {
   filter: brightness(0.88);

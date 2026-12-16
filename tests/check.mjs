@@ -78,6 +78,17 @@ try {
         .map((a) => a.href),
     );
     assert.deepEqual(wrongTargets, []);
+    assert.equal(
+      await page.locator("footer .credits, footer details").count(),
+      0,
+    );
+    if (url.endsWith("/terms/"))
+      assert.equal(
+        await page
+          .locator('main #credits a[href*="commons.wikimedia.org"]')
+          .count(),
+        4,
+      );
     if (url.endsWith("/cookies/") || url.endsWith("/terms/"))
       assert.doesNotMatch(
         await page.locator("main").innerText(),
