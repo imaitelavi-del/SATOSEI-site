@@ -1,7 +1,7 @@
 export const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 export const site = {
   name: "SATOSEI",
-  url: "https://imaitelavi-del.github.io" + basePath,
+  url: "https://satosei.com" + basePath,
   email: "info@satosei.com",
   controller: "SATOSEI",
 };

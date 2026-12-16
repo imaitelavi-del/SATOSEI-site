@@ -1,16 +1,16 @@
 # SATOSEI
 
-Static informational site for GitHub Pages. The publishing branch is main in imaitelavi-del/SATOSEI-site. Every push to main triggers a build, checks and deployment of out/ through GitHub Actions. Select GitHub Actions under Settings → Pages. No custom domain, server functions or third-party hosting are used.
+Static informational site for GitHub Pages. The publishing branch is main in imaitelavi-del/SATOSEI-site. Every push to main triggers a build, checks and deployment of out/ through GitHub Actions. Select GitHub Actions under Settings → Pages. The custom domain is satosei.com, managed in GitHub Pages settings. No server functions or third-party hosting are used.
 
 ## Local development
 
 Use Node 24 and pnpm 11.25.0 with Chrome installed. Run `pnpm install --frozen-lockfile` followed by `pnpm dev`. Open http://localhost:3000/.
 
-For release checks set NEXT_PUBLIC_BASE_PATH to /SATOSEI-site in your shell. Run `pnpm build`, `pnpm lint` and `pnpm test`. The tests start a local server, check the sitemap and internal links, exercise interactions and run axe accessibility checks in Chrome. Test screenshots are ignored. Review keyboard navigation and real devices as well.
+For release checks leave NEXT_PUBLIC_BASE_PATH unset for the root of https://satosei.com. Run `pnpm build`, `pnpm lint` and `pnpm test`. The tests start a local server, check the sitemap and internal links, exercise interactions and run axe accessibility checks in Chrome. Test screenshots are ignored. Review keyboard navigation and real devices as well.
 
 ## Maintenance
 
-Edit app/content.ts for company information, navigation and editorial content. Keep the site origin and workflow path in sync with the GitHub account and repository name. The styles are in app/styles.css. The enquiry form only prepares a local email draft. Visitors send it from their own mail client. No API key, form endpoint, data store or analytics service is required. Never add private information to this public repository.
+Edit app/content.ts for company information, navigation and editorial content. Keep the site origin in sync with the GitHub Pages custom domain. The styles are in app/styles.css. The enquiry form only prepares a local email draft. Visitors send it from their own mail client. No API key, form endpoint, data store or analytics service is required. Never add private information to this public repository.
 
 ## Assets
 
